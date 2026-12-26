@@ -1,0 +1,214 @@
+{
+ "training": 18421,
+ "weights": 22729771,
+ "terms": 33673,
+ "limits": {
+  "rescue": 0.25,
+  "medical": 0.3,
+  "water": 0.475,
+  "food": 0.425,
+  "shelter": 0.275,
+  "infrastructure": 0.225,
+  "life": 0.156
+ },
+ "test": {
+  "messages": 5243,
+  "macro_f1": 0.6375,
+  "auc": 0.9012,
+  "average_precision": 0.6566,
+  "needs": {
+   "rescue": {
+    "messages": 193,
+    "found": 0.2591,
+    "right": 0.5814,
+    "f1": 0.3584
+   },
+   "medical": {
+    "messages": 618,
+    "found": 0.6602,
+    "right": 0.6099,
+    "f1": 0.634
+   },
+   "water": {
+    "messages": 326,
+    "found": 0.7147,
+    "right": 0.7639,
+    "f1": 0.7385
+   },
+   "food": {
+    "messages": 601,
+    "found": 0.797,
+    "right": 0.8302,
+    "f1": 0.8132
+   },
+   "shelter": {
+    "messages": 475,
+    "found": 0.7579,
+    "right": 0.7031,
+    "f1": 0.7295
+   },
+   "infrastructure": {
+    "messages": 526,
+    "found": 0.5665,
+    "right": 0.5369,
+    "f1": 0.5513
+   },
+   "life": {
+    "messages": 741,
+    "found": 0.7584,
+    "right": 0.4132,
+    "f1": 0.535
+   }
+  }
+ },
+ "test_direct": {
+  "messages": 2170,
+  "macro_f1": 0.6321,
+  "auc": 0.9073,
+  "average_precision": 0.6459,
+  "needs": {
+   "rescue": {
+    "messages": 59,
+    "found": 0.0678,
+    "right": 0.4,
+    "f1": 0.1159
+   },
+   "medical": {
+    "messages": 185,
+    "found": 0.627,
+    "right": 0.6444,
+    "f1": 0.6356
+   },
+   "water": {
+    "messages": 168,
+    "found": 0.8095,
+    "right": 0.8344,
+    "f1": 0.8218
+   },
+   "food": {
+    "messages": 362,
+    "found": 0.9144,
+    "right": 0.8827,
+    "f1": 0.8982
+   },
+   "shelter": {
+    "messages": 243,
+    "found": 0.7984,
+    "right": 0.7608,
+    "f1": 0.7791
+   },
+   "infrastructure": {
+    "messages": 124,
+    "found": 0.4677,
+    "right": 0.6444,
+    "f1": 0.5421
+   },
+   "life": {
+    "messages": 224,
+    "found": 0.683,
+    "right": 0.3626,
+    "f1": 0.4737
+   }
+  }
+ },
+ "transformer": {
+  "messages": 5243,
+  "macro_f1": 0.62,
+  "auc": 0.8965,
+  "average_precision": 0.6345,
+  "needs": {
+   "rescue": {
+    "messages": 193,
+    "found": 0.3005,
+    "right": 0.3314,
+    "f1": 0.3152
+   },
+   "medical": {
+    "messages": 618,
+    "found": 0.6133,
+    "right": 0.6254,
+    "f1": 0.6193
+   },
+   "water": {
+    "messages": 326,
+    "found": 0.727,
+    "right": 0.736,
+    "f1": 0.7315
+   },
+   "food": {
+    "messages": 601,
+    "found": 0.8103,
+    "right": 0.8063,
+    "f1": 0.8083
+   },
+   "shelter": {
+    "messages": 475,
+    "found": 0.6084,
+    "right": 0.7918,
+    "f1": 0.6881
+   },
+   "infrastructure": {
+    "messages": 526,
+    "found": 0.5266,
+    "right": 0.5931,
+    "f1": 0.5579
+   },
+   "life": {
+    "messages": 741,
+    "found": 0.7409,
+    "right": 0.4262,
+    "f1": 0.5412
+   }
+  }
+ },
+ "simple": {
+  "messages": 5243,
+  "macro_f1": 0.5893,
+  "auc": 0.8785,
+  "average_precision": 0.6007,
+  "needs": {
+   "rescue": {
+    "messages": 193,
+    "found": 0.2694,
+    "right": 0.4727,
+    "f1": 0.3432
+   },
+   "medical": {
+    "messages": 618,
+    "found": 0.5485,
+    "right": 0.5433,
+    "f1": 0.5459
+   },
+   "water": {
+    "messages": 326,
+    "found": 0.773,
+    "right": 0.6597,
+    "f1": 0.7119
+   },
+   "food": {
+    "messages": 601,
+    "found": 0.7704,
+    "right": 0.7755,
+    "f1": 0.773
+   },
+   "shelter": {
+    "messages": 475,
+    "found": 0.6442,
+    "right": 0.71,
+    "f1": 0.6755
+   },
+   "infrastructure": {
+    "messages": 526,
+    "found": 0.5475,
+    "right": 0.437,
+    "f1": 0.4861
+   },
+   "life": {
+    "messages": 741,
+    "found": 0.7719,
+    "right": 0.3272,
+    "f1": 0.4596
+   }
+  }
+ }
+}

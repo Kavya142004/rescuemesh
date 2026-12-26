@@ -1,0 +1,20 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+.coverage
+node_modules/
+dist/
+test-results/
+playwright-report/
+*.tsbuildinfo
+.DS_Store
+.idea/
+.vscode/
+
+# Compiled C programs
+mesh/station
+mesh/station-checked
+mesh/test_mesh

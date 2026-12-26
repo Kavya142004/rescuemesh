@@ -1,0 +1,22 @@
+{
+ "towns": 24,
+ "stations": 16,
+ "lost": 4,
+ "messages": 720,
+ "healing": {
+  "delivered": 1.0,
+  "median_seconds": 0.05,
+  "slowest_5_percent": 0.35,
+  "networks_repaired": 24,
+  "median_repair": 3.6,
+  "slowest_repair": 4.0
+ },
+ "fixed": {
+  "delivered": 0.8347,
+  "median_seconds": 0.05,
+  "slowest_5_percent": 0.15,
+  "networks_repaired": 0,
+  "median_repair": null,
+  "slowest_repair": null
+ }
+}
